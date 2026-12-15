@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PageCost from "./PageCost";
 function Footer() {
   return (
     <footer className="bg-[#064E65] text-white text-center px-4 py-6 mt-12">
@@ -18,6 +19,7 @@ function Footer() {
         <span className="font-semibold">Needs Report</span> is a project of
         EmpowermentWORKS 501(c)(3).
       </p>
+      <PageCost />
     </footer>
   );
 }
